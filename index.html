@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat Izin</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: #fff;
+      border: 0.5px solid #bbb;
+      border-radius: 6px;
+      padding: 40px 70px;
+      width: 960px; /* Lebar diperbesar lagi */
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .title {
+      font-size: 48px;
+      text-align: left;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    p {
+      margin: 8px 0;
+      font-size: 30px;
+    }
+
+    .space-top {
+      margin-top: 25px;
+    }
+
+    .space-bottom {
+      margin-bottom: 25px;
+    }
+
+    .highlight {
+      color: green;
+      font-weight: bold;
+    }
+
+    .bold {
+      font-weight: bold;
+    }
+
+    /* Tata letak kolom dua sisi: kiri dan kanan */
+    .info {
+      display: grid;
+      grid-template-columns: 350px auto; /* Kolom kiri lebih lebar untuk teks */
+      column-gap: 10px;
+    }
+
+    .approval {
+      margin-top: 0.25em;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="title">Politeknik Energi dan Mineral Akamigas</div>
+
+    <p>Menyatakan Bahwa:</p>
+
+    <div class="space-top info">
+      <p>Surat Jalan Nomor</p><p>: 11071/SI/PM/SJ/BPPAK/2025</p>
+      <p>Nama</p><p>: Valiant Naufal Arsany Syafiq</p>
+      <p>NIM</p><p>: 251440006</p>
+      <p>Keperluan</p><p>: Dinas</p>
+      <p>Keterangan</p><p>: Menghadiri acara keluarga</p>
+      <p>Tanggal Berangkat</p><p>: 1 November 2025 pukul 07:00</p>
+      <p>Tanggal Kembali</p><p>: 5 November 2025 pukul 18:00</p>
+      <p class="space-bottom">Jumlah Hari Izin</p><p class="space-bottom">: 5 Hari</p>
+    </div>
+
+    <p class="approval">Sudah <span class="highlight">Disetujui dan ditandatangani</span> secara elektronik oleh
+      <span class="bold">Subkoordinator Pembangunan Karakter Mahasiswa</span> pada tanggal 16 Oktober 2025.</p>
+  </div>
+</body>
+</html>
